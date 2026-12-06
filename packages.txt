@@ -1,1 +1,4 @@
 fastfetch|2.40.4|System info tool for Space Star OS|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/fastfetch-2.40.4.spkg
+htop|3.3.0|Interactive terminal process viewer|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/htop-3.3.0.spkg
+git|2.48.1|Distributed version control system|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/git-2.48.1.spkg
+
