@@ -3,5 +3,6 @@ htop|3.3.0|Interactive terminal process viewer|https://github.com/hbyteyoutube-a
 git|2.48.1|Distributed version control system|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/git-2.48.1.spkg
 xorg|21.1.16|X.Org X11 Display Server and Libraries|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/xorg-21.1.16.spkg
 jwm|2.4.6|Joe's lightweight X11 Window Manager|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/jwm-2.4.6.spkg
+sudo|1.9.16p2|Run commands as root safely|https://github.com/hbyteyoutube-afk/spacestar-repo/releases/download/v1.0/sudo-1.9.16p2.spkg
 
 
